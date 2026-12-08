@@ -1235,7 +1235,7 @@ const PLATOS = [
     id: "milanesa-pollo",
     categoria: "Platos_a_la_carta",
     nombre: "Milanesa de Pollo",
-    precio: "S/ 26",
+    precio: "S/ 28",
     imagen: "images/milanesa-pollo.jpg",
     resumen:
       "Pechuga de pollo empanizada y dorada, acompañada de arroz, papas fritas y ensalada.",
@@ -1270,7 +1270,7 @@ const PLATOS = [
     id: "milanesa-pobre",
     categoria: "Platos_a_la_carta",
     nombre: "Milanesa a lo Pobre",
-    precio: "S/28",
+    precio: "S/30",
     imagen: "images/milanesa-pobre.jpg",
     resumen:
       "Milanesa de pollo con huevo frito, plátano, arroz y papas fritas.",
