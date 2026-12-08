@@ -10,7 +10,7 @@ const PLATOS = [
     precio: "S/ 20",
     imagen: "images/Sabor_de_casa/chicharron-mote-cafe.jpg",
     resumen:
-      "Crujiente chicharrón de cerdo acompañado de mote y café cajamarquino.",
+      "Crujiente chicharrón de cerdo acompañado de mote y café pasado.",
     descripcion:
       "Exquisito chicharrón preparado con carne de cerdo seleccionada, cocido lentamente hasta quedar crocante por fuera y jugoso por dentro. Se sirve con mote pelado y una taza de café cajamarquino recién preparado, logrando una combinación tradicional muy apreciada en la región.",
     caracteristicas: [
@@ -44,7 +44,7 @@ const PLATOS = [
     precio: "S/ 18",
     imagen: "images/Sabor_de_casa/trucha-frita-yuca-cafe.jpg",
     resumen:
-      "Trucha frita acompañada de yuca sancochada y una taza de café cajamarquino.",
+      "Trucha frita acompañada de yuca sancochada y una taza de café pasado.",
     descripcion:
       "Deliciosa trucha fresca frita hasta quedar dorada y crujiente, servida con yuca sancochada y una aromática taza de café producido en las montañas de Cajamarca. Un plato tradicional que combina el sabor de la trucha con uno de los mejores cafés del Perú.",
     caracteristicas: [
